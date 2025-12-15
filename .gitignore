@@ -1,0 +1,30 @@
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+out/
+cmake-build*/
+
+# Internal / non-public
+include/
+lib/
+samples/
+
+# TouchDesigner artifacts
+*.toe
+*.tox
+*.td
+*.tdx
+*.plugin.json
+
+# Binaries
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.pdb
